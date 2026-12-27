@@ -37,24 +37,33 @@ I like owning a product end-to-end: design → build → ship → iterate.
 
 ---
 
+### 🌟 Open Source
+
+Tools I built and maintain for the **Claude Code** ecosystem — distilled from actually shipping apps and games, not from docs.
+
+- **[claude-mobile-skills](https://github.com/MertkanFirlar/claude-mobile-skills)** — the missing mobile toolkit for Claude Code: signed release builds, Gradle build-failure debugging, AdMob, Play Store shipping, New Architecture migration. *MIT.*
+- **[claude-skia-game-skills](https://github.com/MertkanFirlar/claude-skia-game-skills)** — teach Claude Code to build real 60fps games in React Native Skia: game loops, 2D physics, performance, monetization. *MIT.*
+
+---
+
 ### 🚀 Apps I've Shipped (Google Play)
 
 | App | What it is | Stack |
 |-----|------------|-------|
-| **Cüzdan AI — Budget & Savings** | AI-powered budgeting with voice expense entry (speech-to-text) & smart categorization | React Native · TypeScript · Cloudflare Workers |
-| **YÖKDİL — Exam Prep** | YÖKDİL/YDS prep: 1,000+ word database, word-hunt games, offline notes | React Native · TypeScript |
-| **Stickyo — Sticker Maker** | WhatsApp/Telegram sticker maker with ML Kit background removal | React Native · TypeScript |
-| **Desert Blast** | Mobile puzzle game: level progression, rewards, custom animations | React Native |
+| **[Cüzdan AI — Budget & Savings](https://github.com/MertkanFirlar/cuzdan-ai)** | AI-powered budgeting with voice expense entry (speech-to-text) & smart categorization | React Native · TypeScript · Cloudflare Workers |
+| **[YÖKDİL — Exam Prep](https://github.com/MertkanFirlar/Cikmiskelimeler)** | YÖKDİL/YDS prep: 1,000+ word database, word-hunt games, offline notes | React Native · TypeScript |
+| **[Stickyo — Sticker Maker](https://github.com/MertkanFirlar/Stickyo)** | WhatsApp/Telegram sticker maker with ML Kit background removal | React Native · TypeScript |
+| **[Yankı — Sonar Reflex Game](https://github.com/MertkanFirlar/yanki)** | Sonar-themed reflex game built with React Native Skia | React Native · Skia |
 
-> 📦 Most app source lives in private repos (release keystores & secrets). Happy to walk through the code on request.
+> 📦 Several apps live in private repos (release keystores & secrets). Happy to walk through the code on request.
 
 ---
 
 ### 🔭 Currently
 
-- Building AI-assisted mobile apps and shipping them solo, end-to-end
-- Exploring LLM tooling and automation
-- Open to remote opportunities — React Native / Frontend / Full-Stack
+- Building AI-assisted mobile apps and games, shipping them solo end-to-end
+- Maintaining open-source skills for the Claude Code ecosystem
+- Open to remote opportunities — **React Native / Frontend / Full-Stack**
 
 ---
 
